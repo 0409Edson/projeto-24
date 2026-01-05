@@ -57,15 +57,19 @@ const carro1 = new Carro("Toyota", "Corolla", 4);
 const carro2 = new Carro("Volkswagen", "Golf", 2);
 const moto1 = new Moto("Honda", "CB 500", 500);
 
-// Executando métodos para demonstrar o funcionamento
-console.log("--- Instância 1 ---");
-carro1.exibirDados();
-carro1.acelerar();
+function executarExercicio() {
+    console.log("--- Instância 1 ---");
+    carro1.exibirDados();
+    carro1.acelerar();
 
-console.log("\n--- Instância 2 ---");
-carro2.exibirDados();
-carro2.acelerar();
+    console.log("\n--- Instância 2 ---");
+    carro2.exibirDados();
+    carro2.acelerar();
 
-console.log("\n--- Instância 3 ---");
-moto1.exibirDados();
-moto1.acelerar();
+    console.log("\n--- Instância 3 ---");
+    moto1.exibirDados();
+    moto1.acelerar();
+}
+
+// Executa automaticamente
+executarExercicio();

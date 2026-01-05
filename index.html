@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício Módulo 24 - OO JS</title>
+    <style>
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: #0f172a;
+            color: #f8fafc;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        .container {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(10px);
+            padding: 2rem;
+            border-radius: 1rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            max-width: 600px;
+            width: 90%;
+        }
+
+        h1 {
+            color: #38bdf8;
+            margin-top: 0;
+            font-size: 1.5rem;
+            text-align: center;
+        }
+
+        #output {
+            background: #020617;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 0.9rem;
+            white-space: pre-wrap;
+            border-left: 4px solid #38bdf8;
+            margin-top: 1rem;
+        }
+
+        .info {
+            font-size: 0.85rem;
+            color: #94a3b8;
+            text-align: center;
+            margin-top: 1.5rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Exercício Módulo 24: Programação Orientada a Objetos</h1>
+        <div id="output">Carregando resultados do console...</div>
+        <p class="info">Abra o console do desenvolvedor (F12) para ver os logs detalhados.</p>
+    </div>
+
+    <script>
+        // Capturar o log do console para exibir na tela
+        const outputDiv = document.getElementById('output');
+        const originalLog = console.log;
+        let logs = [];
+
+        console.log = function (...args) {
+            originalLog.apply(console, args);
+            logs.push(args.join(' '));
+            outputDiv.textContent = logs.join('\n');
+        };
+    </script>
+    <script src="main.js"></script>
+</body>
+
+</html>
